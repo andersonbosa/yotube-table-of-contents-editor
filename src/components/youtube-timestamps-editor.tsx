@@ -116,8 +116,9 @@ export default function YouTubeTimestampsEditor() {
                                         rel="noopener noreferrer"
                                         className="text-blue-600 underline"
                                     >
-                                        {item.time} {item.text}
+                                        {item.time}
                                     </a>
+                                    {item.text}
                                 </li>
                             ))}
                         </ul>
